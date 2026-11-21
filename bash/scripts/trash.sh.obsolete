@@ -4,6 +4,9 @@
 # A simple trash script that handles spaces and integrates properly with GUI Trash system.
 # Handles spaces properly according to every test I've devised so far.
 
+# Update Sat Nov 21 05:22:19 PM EST 2026: Linux has long since provided a utility for this that didn't use to exist.
+# That is why this script is now obsolete and serves only as an example of my skills.
+
 set -e
 
 TRASHLOC="$HOME/.local/share/Trash"
